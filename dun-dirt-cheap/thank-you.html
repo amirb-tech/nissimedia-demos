@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quote Request Received | Dun' Dirt Cheap Lawn &amp; Landscape</title>
+  <meta name="description" content="Thank you for requesting a quote from Dun' Dirt Cheap Lawn &amp; Landscape in Tulsa, OK." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="./thank-you.html" />
+  <meta property="og:title" content="Quote Request Received | Dun' Dirt Cheap Lawn &amp; Landscape" />
+  <meta property="og:image" content="./assets/og-image.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png" />
+  <link rel="shortcut icon" href="./assets/favicon.ico" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="./index.html" class="logo">
+        <span class="logo-primary">Dun' Dirt Cheap</span>
+        <span class="logo-sub">Lawn &amp; Landscape / Tulsa, OK</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./index.html#services">Services</a>
+        <a href="./index.html#compare">Field Work</a>
+        <a href="./index.html#quote">Quick Quote</a>
+        <a href="./index.html#contact">Location</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="tel:+19184161486" class="btn btn-primary">Call (918) 416-1486</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="subpage-main">
+    <div class="container status-container">
+      <p class="eyebrow">Request Confirmed</p>
+      <h1 class="subpage-title">We Have Your Quote Request.</h1>
+      <p class="t-body" style="margin-bottom: 24px;">
+        Our Tulsa crew will review your scope and reach out promptly to schedule your walkthrough. Need urgent storm cleanup or same-day tree work? Call us directly below.
+      </p>
+
+      <div class="summary-card" id="quoteSummaryCard">
+        <span class="t-label">Request Summary</span>
+        <dl id="quoteSummaryList">
+          <div class="summary-row"><dt>Service</dt><dd id="sumService">Tree &amp; Landscape Estimate</dd></div>
+          <div class="summary-row"><dt>Timeline</dt><dd id="sumTiming">Upcoming</dd></div>
+          <div class="summary-row"><dt>Name</dt><dd id="sumName">Tulsa Property Owner</dd></div>
+          <div class="summary-row"><dt>Phone</dt><dd id="sumPhone">Provided in request</dd></div>
+        </dl>
+      </div>
+
+      <div class="status-actions">
+        <a href="tel:+19184161486" class="btn btn-primary">Call (918) 416-1486</a>
+        <a href="./index.html" class="btn btn-outline">Return to Home</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dun' Dirt Cheap Lawn &amp; Landscape. 6722 S 111th E Ave, Tulsa, OK 74133.</p>
+        <div class="footer-bottom-links">
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      try {
+        var raw = sessionStorage.getItem('ddc_quote');
+        if (!raw) return;
+        var data = JSON.parse(raw);
+        if (data.service) document.getElementById('sumService').textContent = data.service;
+        if (data.timing) document.getElementById('sumTiming').textContent = data.timing;
+        if (data.name) document.getElementById('sumName').textContent = data.name;
+        if (data.phone) document.getElementById('sumPhone').textContent = data.phone;
+      } catch (_e) {}
+    })();
+  </script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
