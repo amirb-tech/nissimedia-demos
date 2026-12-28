@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estimate Request Received | Lawnovations Tulsa</title>
+  <meta name="description" content="Thank you for contacting Lawnovations Tulsa. We will follow up regarding your Tulsa hardscaping or drainage project.">
+  <meta name="theme-color" content="#0c0f0d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Estimate Request Received | Lawnovations Tulsa">
+  <meta property="og:description" content="Thank you for contacting Lawnovations Tulsa. We will follow up regarding your Tulsa hardscaping or drainage project.">
+  <meta property="og:image" content="./assets/og-image.jpg">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png">
+  <link rel="shortcut icon" href="./assets/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <!-- Placeholder Analytics Snippet -->
+  <script>
+    window.LAWNOVATIONS_ANALYTICS = { enabled: false, provider: "placeholder-ga4", measurementId: "G-XXXXXXXXXX" };
+  </script>
+</head>
+<body>
+  <header class="site-header is-scrolled" id="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="Lawnovations Tulsa Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">LAWNOVATIONS</span>
+          <span class="brand-sub">TULSA, OK</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="./index.html#services">Services</a>
+        <a href="./index.html#transformation">Transformation</a>
+        <a href="./index.html#process">Process</a>
+        <a href="./index.html#location">Location</a>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:+19183615296" class="header-phone">(918) 361-5296</a>
+        <a href="./index.html#quote" class="btn btn-primary btn-sm">Start Estimate</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+        <a href="./index.html#services">Services</a>
+        <a href="./index.html#transformation">Transformation</a>
+        <a href="./index.html#process">Process</a>
+        <a href="./index.html#quote">3-Tap Estimate</a>
+        <a href="./index.html#location">Location &amp; Contact</a>
+        <a href="tel:+19183615296" class="mobile-drawer-call">Call (918) 361-5296</a>
+      </nav>
+    </div>
+  </header>
+  <main class="status-page">
+    <div class="container">
+      <article class="status-card">
+        <span class="section-index">REQUEST RECEIVED</span>
+        <h1>Thank you. Your walkthrough request is logged.</h1>
+        <p class="quote-lead">
+          We received your project scope below. A member of Lawnovations Tulsa will reach out to coordinate your on-site walkthrough in Tulsa. Need an immediate answer? Call us directly.
+        </p>
+
+        <div class="summary-grid" aria-label="Submitted Project Summary">
+          <div class="summary-item">
+            <span>SELECTED SERVICE</span>
+            <strong id="ty-service">Custom Hardscaping &amp; Patios</strong>
+          </div>
+          <div class="summary-item">
+            <span>TIMELINE</span>
+            <strong id="ty-timeline">Ready Now</strong>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <a href="tel:+19183615296" class="btn btn-primary">Call (918) 361-5296</a>
+          <a href="./index.html" class="btn btn-outline">Return to Home</a>
+        </div>
+      </article>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var service = params.get("service");
+      var timeline = params.get("timeline");
+      if (!service || !timeline) {
+        try {
+          var saved = JSON.parse(sessionStorage.getItem("lawnovations_quote") || "{}");
+          service = service || saved.service;
+          timeline = timeline || saved.timeline;
+        } catch (_e) {}
+      }
+      if (service) document.getElementById("ty-service").textContent = service;
+      if (timeline) document.getElementById("ty-timeline").textContent = timeline;
+    })();
+  </script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="./index.html" class="brand">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">
+              <span class="brand-name">LAWNOVATIONS</span>
+              <span class="brand-sub">TULSA, OK</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Architectural hardscaping, yard drainage, retaining walls, and outdoor living construction serving Tulsa, OK and surrounding communities.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="./index.html#services">Custom Hardscaping &amp; Patios</a></li>
+            <li><a href="./index.html#services">Yard Drainage &amp; French Drains</a></li>
+            <li><a href="./index.html#services">Retaining Walls</a></li>
+            <li><a href="./index.html#services">Architectural Landscape Design</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+19183615296">(918) 361-5296</a></li>
+            <li><a href="mailto:lawnovations@msn.com">lawnovations@msn.com</a></li>
+            <li><a href="https://www.instagram.com/lawnovationstulsa/" target="_blank" rel="noopener noreferrer">@lawnovationstulsa</a></li>
+            <li>2930 West Skelly Drive, Tulsa, OK 74107</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Site</h4>
+          <ul>
+            <li><a href="./privacy.html">Privacy Policy</a></li>
+            <li><a href="./terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="./index.html#quote">3-Tap Estimate</a></li>
+            <li><a href="./404.html">404 Page</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Lawnovations Tulsa. All rights reserved.</p>
+        <p>Tulsa, Oklahoma | 4.7 stars across 116 Google reviews</p>
+      </div>
+    </div>
+  </footer>
+  <div class="mobile-sticky-cta" role="region" aria-label="Quick Contact Actions">
+    <a href="tel:+19183615296" class="btn btn-outline btn-sm">Call Now</a>
+    <a href="./index.html#quote" class="btn btn-primary btn-sm">3-Tap Estimate</a>
+  </div>
+  <script src="./app.js" defer></script>
+</body>
+</html>
