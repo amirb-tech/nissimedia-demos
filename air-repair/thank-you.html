@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request Received | Air Repair Heating and Cooling</title>
+  <meta name="description" content="Your service request has been received. Air Repair Heating and Cooling will call you back shortly. For immediate HVAC service in Tulsa call (918) 584-4721.">
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Request Received | Air Repair Heating and Cooling">
+  <meta property="og:description" content="Your HVAC service request has been received. We will call you back soon. Tulsa, OK (918) 584-4721.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-thankyou">
+
+  <header class="site-header" role="banner">
+    <div class="header-inner container">
+      <a href="index.html" class="brand-mark" aria-label="Air Repair Heating and Cooling - Home">
+        <span class="brand-primary">AIR REPAIR</span>
+        <span class="brand-sub">HEATING &amp; COOLING</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="thankyou-main" id="main-content">
+    <div class="thankyou-content container">
+      <div class="thankyou-icon" aria-hidden="true">
+        <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="28" cy="28" r="27" stroke="#C86D2D" stroke-width="2"/>
+          <path d="M17 28.5L24.5 36L39 21" stroke="#C86D2D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="section-eyebrow mono-label" id="greetingLabel">REQUEST RECEIVED</span>
+      <h1 class="thankyou-headline" id="thankYouHeadline">We Got Your Request</h1>
+      <div class="thankyou-summary" id="thankYouSummary" aria-live="polite">
+        <!-- Populated by JS -->
+      </div>
+      <p class="thankyou-body">
+        A member of the Air Repair team will call you back during office hours (Monday through Friday, 8:00 AM to 5:00 PM). If this is an emergency, call us directly now for 24-hour dispatch available Sunday through Friday.
+      </p>
+      <div class="thankyou-discount-note">
+        <span class="mono-label">NEW CUSTOMER REMINDER:</span> Mention this online request when we call to receive $20 off your first repair.
+      </div>
+      <div class="thankyou-actions">
+        <a href="tel:+19185844721" class="btn btn-primary" aria-label="Call Air Repair immediately at (918) 584-4721">
+          Call (918) 584-4721 Now
+        </a>
+        <a href="index.html" class="btn btn-outline" aria-label="Return to Air Repair homepage">
+          Back to Homepage
+        </a>
+      </div>
+      <div class="thankyou-meta">
+        <span class="mono-label">AIR REPAIR HEATING &amp; COOLING</span>
+        <span class="thankyou-address">1612 E 6th St, Tulsa, OK 74120</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span class="footer-copy">&copy; 2026 Air Repair Heating and Cooling. All rights reserved. Tulsa, OK.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      var params = new URLSearchParams(window.location.search);
+      var service = params.get('service') || '';
+      var timing = params.get('timing') || '';
+      var name = params.get('name') || '';
+
+      if (name) {
+        var headlineEl = document.getElementById('thankYouHeadline');
+        if (headlineEl) headlineEl.textContent = 'Got It, ' + decodeURIComponent(name) + '.';
+      }
+
+      var summaryEl = document.getElementById('thankYouSummary');
+      if (summaryEl && (service || timing)) {
+        var parts = [];
+        if (service) parts.push('<span class="summary-service">' + decodeURIComponent(service) + '</span>');
+        if (timing) parts.push('<span class="summary-timing">' + decodeURIComponent(timing) + '</span>');
+        summaryEl.innerHTML = '<div class="summary-row">' + parts.join('<span class="summary-divider" aria-hidden="true"></span>') + '</div>';
+      }
+    })();
+  </script>
+
+</body>
+</html>

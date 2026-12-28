@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none">
+  <rect width="32" height="32" rx="4" fill="#11100F"/>
+  <rect x="1" y="1" width="30" height="30" rx="3" stroke="#C97D45" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <text
+    x="16"
+    y="23"
+    font-family="'Barlow Condensed', 'Arial Narrow', sans-serif"
+    font-size="21"
+    font-weight="800"
+    text-anchor="middle"
+    fill="#C97D45"
+    letter-spacing="-0.5"
+  >G</text>
+</svg>

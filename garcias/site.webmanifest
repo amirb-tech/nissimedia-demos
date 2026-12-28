@@ -1,0 +1,35 @@
+{
+  "name": "Garcia's Car Detailing - Tulsa, OK",
+  "short_name": "Garcia's Detail",
+  "description": "Professional auto detailing in Tulsa, Oklahoma. Full interior and exterior detail, paint correction, ceramic coating, and express showroom detail.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#11100F",
+  "theme_color": "#11100F",
+  "orientation": "portrait-primary",
+  "categories": ["automotive", "business", "lifestyle"],
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Book a Detail",
+      "short_name": "Book",
+      "description": "Book your detailing appointment",
+      "url": "./#book",
+      "icons": [{ "src": "assets/favicon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Call Us",
+      "short_name": "Call",
+      "description": "Call Garcia's Car Detailing",
+      "url": "tel:+19189028983",
+      "icons": [{ "src": "assets/favicon.svg", "sizes": "any" }]
+    }
+  ]
+}

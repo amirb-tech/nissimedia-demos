@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Booking Request Confirmed - Garcia's Car Detailing Tulsa</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .thankyou-card {
+      background: var(--surface-700);
+      border: 1px solid var(--surface-500);
+      border-radius: 2px;
+      padding: 28px 24px;
+      margin: 28px 0 36px;
+      text-align: left;
+      max-width: 440px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .thankyou-card__row {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--surface-500);
+    }
+
+    .thankyou-card__row:last-child {
+      border-bottom: none;
+    }
+
+    .thankyou-card__label {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 500;
+      color: var(--bronze);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      min-width: 64px;
+      padding-top: 2px;
+      flex-shrink: 0;
+    }
+
+    .thankyou-card__value {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-light);
+      line-height: 1.4;
+    }
+
+    .thankyou-icon {
+      width: 56px;
+      height: 56px;
+      background: var(--bronze);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+    }
+
+    .thankyou-note {
+      font-size: 13px;
+      color: var(--ink-light-muted);
+      line-height: 1.6;
+      margin-bottom: 8px;
+    }
+
+    .static-page__content {
+      padding-top: 60px;
+      padding-bottom: 80px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="static-page">
+    <header class="static-page__header">
+      <div class="static-page__header-inner">
+        <a href="index.html" class="header__logo" aria-label="Garcia's Car Detailing - Return to home">
+          <span class="header__logo-mark" aria-hidden="true">G</span>
+          <span class="header__logo-text">
+            <span class="header__logo-name">Garcia's</span>
+            <span class="header__logo-sub">Car Detailing - Tulsa</span>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <main class="static-page__content" id="main-content">
+      <div class="static-page__inner" style="max-width: 560px;">
+
+        <div class="thankyou-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M5 12l5 5L19 7" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <span class="static-page__eyebrow">Request Received</span>
+        <h1 class="static-page__heading" id="thankyou-title" style="font-size: clamp(32px, 6vw, 60px); line-height: 1.0;">You're all set.</h1>
+
+        <p class="thankyou-note">Thank you<span id="thankyou-name"></span>. Garcia's Car Detailing will call you to confirm your appointment. For fastest service, call us directly at <a href="tel:+19189028983" style="color: var(--bronze); text-decoration: underline;">(918) 902-8983</a>.</p>
+
+        <div class="thankyou-card" aria-label="Your booking request summary">
+          <div class="thankyou-card__row">
+            <span class="thankyou-card__label">Service</span>
+            <span class="thankyou-card__value thankyou-service" id="thankyou-service">Your selected service</span>
+          </div>
+          <div class="thankyou-card__row">
+            <span class="thankyou-card__label">Timing</span>
+            <span class="thankyou-card__value" id="thankyou-timing">Your selected timing</span>
+          </div>
+          <div class="thankyou-card__row">
+            <span class="thankyou-card__label">Studio</span>
+            <span class="thankyou-card__value">Garcia's Car Detailing - 7743 E 38th St Ste N, Tulsa, OK 74145</span>
+          </div>
+          <div class="thankyou-card__row">
+            <span class="thankyou-card__label">Hours</span>
+            <span class="thankyou-card__value">By Appointment - Call (918) 902-8983 for Availability</span>
+          </div>
+        </div>
+
+        <div class="static-page__actions">
+          <a href="tel:+19189028983" class="btn btn--bronze btn--lg" aria-label="Call Garcia's Car Detailing to confirm your appointment">Call to Confirm</a>
+          <a href="index.html" class="btn btn--outline-light btn--lg">Back to Home</a>
+        </div>
+
+        <p style="margin-top: 32px; font-size: 12px; font-family: 'JetBrains Mono', monospace; color: #B8B0A5; letter-spacing: 0.06em; text-transform: uppercase;">
+          Follow us: <a href="https://www.instagram.com/garciascardetailing6/" target="_blank" rel="noopener noreferrer" style="color: var(--bronze);">@garciascardetailing6</a>
+        </p>
+      </div>
+    </main>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
