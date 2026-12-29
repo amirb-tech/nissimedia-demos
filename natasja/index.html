@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="nl" data-k="0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Natasja website concept</title>
+<meta name="description" content="Conceptwebsite voor Natasja: nagels, make-up en cupping. Kies je lakkleur, bekijk de behandelingen en vraag een afspraak aan.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:title" content="Natasja website concept">
+<meta property="og:description" content="Conceptwebsite voor Natasja: nagels, make-up en cupping. Kies je lakkleur, bekijk de behandelingen en vraag een afspraak aan.">
+<meta property="og:url" content="https://demos.nissimedia.eu/natasja/">
+<meta property="og:image" content="https://demos.nissimedia.eu/natasja/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="Concept one-page website in Dutch for a make-up artist who also does nails and cupping. It opens on glossy liquid nail lacquer with the name set large across it, which draws back like a wave on scroll to reveal a film. Visitors pick one of six lacquer colours, choose treatments with sample prices and complete an appointment message to copy. Dark, cinematic, with slim fashion lettering. A calendar demo shows an automated Instagram DM booking and how a late cancellation is offered to the next customer. A beauty salon landing page.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Imbue:opsz,wght@10..100,300..500&display=swap" rel="stylesheet">
+<style>
+:root{--c:#a00d27;--dk:#22040a;--lt:#faf5f5;--mid:#7d5a60;--out:cubic-bezier(.23,1,.32,1);--io:cubic-bezier(.77,0,.175,1);--g:max(4vw,20px)}
+[data-k="1"]{--c:#b5431a;--dk:#260d04;--lt:#fbf6f3;--mid:#80604f}
+[data-k="2"]{--c:#946107;--dk:#231703;--lt:#faf8f2;--mid:#74653f}
+[data-k="3"]{--c:#0e5a40;--dk:#031a12;--lt:#f4f8f6;--mid:#4d6c60}
+[data-k="4"]{--c:#1a3d96;--dk:#050e29;--lt:#f4f6fb;--mid:#566488}
+[data-k="5"]{--c:#5b2377;--dk:#180722;--lt:#f8f5fa;--mid:#735f7e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--lt);color:var(--dk);font:400 17px/1.6 "Hanken Grotesk",system-ui,sans-serif;color-scheme:light;overflow-x:clip;transition:background-color .9s,color .9s;-webkit-font-smoothing:antialiased}
+::selection{background:var(--c);color:#fff}
+h1,h2,h3,.d{font-family:Imbue,"Bodoni MT",Didot,serif;font-weight:300;line-height:.94;letter-spacing:-.025em;margin:0;text-wrap:balance}
+p{margin:0;max-width:44ch;text-wrap:pretty}a{color:inherit}
+img,video{display:block;width:100%;height:100%;object-fit:cover}
+canvas{display:block;pointer-events:none}
+button{font:inherit;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;height:42px;padding:0 20px;border:0;border-radius:6px;font-size:16px;background:#fff;color:#170509;font-weight:500;text-decoration:none;cursor:pointer;transition:transform .16s var(--out),background-color .2s}
+.btn:active{transform:scale(.97)}
+.lk{background:none;border:0;padding:12px 0;cursor:pointer;text-decoration:none;font-weight:500;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 10px)/100% 1px no-repeat;transition:background-size .35s var(--out)}
+@media(hover:hover) and (pointer:fine){.lk:hover{background-size:0 1px}.btn:hover{background-color:#f3e9ea}}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#000;padding:12px;z-index:9}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style id="qa-fix-2">#opnieuw{height:42px;min-height:42px;padding:0 12px;border-radius:6px;display:inline-flex;align-items:center}</style>
+</head>
+<body>
+<a class="skip" href="#behandelingen">Naar de behandelingen</a>
+<style>
+.stage{height:260svh;background:#0c0205;color:#fff}
+.pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.film,.film video,.pin canvas,.ui,.line{position:absolute;inset:0}
+.film::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c020500 38%,#0c0205b3 100%),linear-gradient(0deg,#0c0205a6,#0c020500 40%)}
+.line{display:grid;align-content:center;justify-items:end;padding:0 var(--g)}
+h1{font-size:clamp(60px,8.6vw,164px);width:5.9em}
+.pz{position:absolute;left:var(--g);bottom:26px;width:42px;height:42px;border:1px solid #fff9;border-radius:6px;background:none;cursor:pointer;display:grid;place-items:center;z-index:1}
+.pz::before{content:"";width:11px;height:14px;border:solid #fff;border-width:0 3px;box-sizing:border-box}.pz.off::before{border-width:7px 0 7px 12px;border-color:transparent transparent transparent #fff;width:0;height:0;margin-left:3px}
+.pin canvas{width:100%;height:100%;z-index:2}
+.nogl .pin canvas{background:radial-gradient(120% 90% at 30% 0,color-mix(in srgb,var(--c),#fff 14%),var(--c) 45%,var(--dk))}
+.wm{align-self:center;justify-self:center;font-size:min(46vw,74svh);line-height:.74;letter-spacing:-.045em;padding-bottom:.1em;white-space:nowrap;user-select:none}
+.ui{z-index:3;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;padding:0 var(--g)}
+.ui>*{pointer-events:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:18px 0}
+.top nav{display:flex;gap:32px}
+.top small{font-size:14px;max-width:34ch;line-height:1.4}
+.bot{grid-row:3;display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:24px 40px;padding-bottom:32px}
+.bot>p{font-size:19px;line-height:1.45;max-width:25ch}.bot>.btn{justify-self:end}
+.hearts{border:0;margin:0;padding:0;text-align:center}
+.hearts legend{padding:0;margin:0 auto 4px;font-size:15px}
+.hearts div{display:flex;justify-content:center}
+.hearts label{position:relative;width:50px;height:48px;display:grid;place-items:center;cursor:pointer}
+.hearts input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.hearts svg{width:27px;height:27px;fill:var(--h);stroke:#fff;stroke-width:1.6;transition:transform .25s var(--out);overflow:visible}
+.hearts label:active svg{transform:scale(.88)}
+.hearts :checked+svg{transform:scale(1.35);stroke-width:1.9}
+.hearts :focus-visible+svg{outline:2px solid #fff;outline-offset:5px;border-radius:4px}
+@media(max-width:860px){
+.stage{height:230svh}.line{align-content:end;justify-items:start;padding-bottom:104px}h1{font-size:clamp(54px,17.4vw,120px);width:auto}.wm{font-size:min(50vw,60svh)}
+.film::after{background:linear-gradient(0deg,#0c0205eb 4%,#0c020500 70%)}
+.top nav a:first-child{display:none}.top small{font-size:13px}
+.bot{grid-template-columns:minmax(0,1fr);gap:16px;padding-bottom:max(22px,env(safe-area-inset-bottom,0px))}.bot>p{max-width:none;text-align:center;font-size:17px;order:-1}.bot>.btn{justify-self:center;width:auto}.hearts div{justify-content:space-between}.hearts svg{width:30px;height:30px}}
+</style>
+<div id="top"></div><div class="stage" id="stage"><div class="pin">
+<div class="film"><video id="film" muted loop playsinline autoplay aria-label="Een nagel wordt gelakt"></video></div>
+<div class="line"><h1>Natasja doet je nagels, je <span style="white-space:nowrap">make-up</span> en je rug.</h1></div>
+<button class="pz" type="button"></button>
+<canvas id="lak1" aria-hidden="true"></canvas>
+<div class="ui" id="ui">
+<header class="top"><small>Conceptontwerp voor Natasja door Amir Bahmai. Nog geen officiële website.</small><nav aria-label="Hoofdmenu"><a class="lk" href="#behandelingen">Behandelingen</a><a class="lk" href="#aanvragen">Afspraak</a></nav></header>
+<div class="wm d" id="wm" aria-hidden="true">Natasja</div>
+<div class="bot"><p>Nagels, make-up en cupping</p>
+<fieldset class="hearts" id="hearts"><legend>Kies je lak</legend><div></div></fieldset>
+<a class="btn" href="#aanvragen">Afspraak aanvragen</a></div>
+</div></div></div>
+
+<main>
+<style>
+#behandelingen{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 7vw;padding:0 var(--g)}
+.frame{position:sticky;top:0;height:100svh;padding:5svh 0}
+.fr{position:relative;height:100%;overflow:hidden}
+.fr figure{position:absolute;inset:0;margin:0;clip-path:inset(100% 0 0 0);transition:clip-path 1s var(--io)}
+.nl{object-position:50% 30%}
+.fr figure img{transform:scale(1.12);transition:transform 1.3s var(--out)}
+.fr figure.on,.fr figure.was{clip-path:inset(0)}
+.fr figure.on img{transform:none}
+.grp{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:9svh 0}
+.grp h2{font-size:clamp(92px,15.5vw,290px);margin-left:-.04em}
+.grp>p{font-size:20px;margin-top:.5em;padding-top:clamp(22px,2.6vw,44px);color:var(--mid);transition:color .9s}
+.list{list-style:none;margin:5svh 0 0;padding:0}
+.list button{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto 26px;gap:22px;align-items:center;min-height:78px;padding:10px 0;border:0;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent);background:none;text-align:left;cursor:pointer;transition:opacity .25s}
+.list li:last-child button{border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent)}
+.list .d{font-size:clamp(29px,2.9vw,44px);letter-spacing:-.01em;font-weight:400;line-height:1.05}
+.list small{font:400 15px "Hanken Grotesk",system-ui,sans-serif;letter-spacing:0;color:var(--mid);margin-left:.6em;white-space:nowrap}
+.list b{font-weight:400;font-size:19px;font-variant-numeric:tabular-nums}
+.list i{width:26px;height:26px;position:relative;transition:transform .35s var(--out)}
+.list i::before,.list i::after{content:"";position:absolute;left:0;top:50%;width:100%;height:1.5px;background:currentColor}.list i::after{transform:rotate(90deg)}
+.list [aria-pressed=true] i{transform:rotate(45deg)}
+.list [aria-pressed=true]{color:var(--c)}
+@media(hover:hover) and (pointer:fine){.list:hover button:not(:hover):not([aria-pressed=true]){opacity:.38}}
+.sm{font-size:15px!important;margin-top:28px!important;padding:0!important;max-width:56ch}
+.mob{display:none}
+@media(max-width:860px){#behandelingen{display:block}.frame{display:none}.mob{display:block;position:relative;overflow:hidden;aspect-ratio:4/5;margin:0 calc(var(--g)*-1) 44px 0}.grp{min-height:0;padding:72px 0 28px}.grp h2{font-size:31vw}.grp:first-child{padding-top:88px}}
+</style>
+<section id="behandelingen" aria-label="Behandelingen">
+<div class="frame" aria-hidden="true"><div class="fr" id="fr">
+<figure class="on"><img class="nl" src="nagels.jpg" alt=""></figure><figure><img src="bruid.jpg" alt=""></figure><figure><img src="glazen.jpg" alt=""></figure></div></div>
+<div id="grps">
+<div class="grp" id="nagels"><div class="mob"><img class="nl" src="nagels.jpg" alt="Een hand met donkerrode nagels boven een spiegel, naast witte bloemen"></div><h2>Nagels</h2><p>Verzorgd, in vorm en gelakt in de kleur die jij kiest.</p><ul class="list" data-s="0"></ul><p class="sm">Alle behandelingen en prijzen op deze pagina zijn voorbeelden. Natasja vult haar eigen lijst in.</p></div>
+<div class="grp" id="make-up"><div class="mob"><img src="bruid.jpg" loading="lazy" alt="Een bruid krijgt blush opgebracht"></div><h2>Make-up</h2><p>Voor een gewone dag, een feest of je bruiloft.</p><ul class="list" data-s="1"></ul></div>
+<div class="grp" id="cupping"><div class="mob"><img src="glazen.jpg" loading="lazy" alt="Cuppingglazen op een rug"></div><h2>Cupping</h2><p>Massage met vacuümcups op de huid. Alleen voor vrouwen.</p><ul class="list" data-s="2"></ul><p class="sm">De cups kunnen ronde plekken achterlaten die enkele dagen zichtbaar blijven. Ben je zwanger, gebruik je bloedverdunners of heb je een huidaandoening? Overleg eerst met je arts.</p></div>
+</div></section>
+
+<style>
+#bruid{position:relative;height:100svh;margin-top:10svh;color:#fff}
+#bruid picture{position:absolute;inset:0;display:block;overflow:hidden}
+#bruid picture::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#1a0a0ce6,#1a0a0c00 62%)}
+.bt{position:absolute;inset:auto var(--g) 8svh;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px 7vw;align-items:end}
+.bt h2{font-size:clamp(64px,10.4vw,196px)}.bt p{font-size:20px;margin-bottom:24px}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){#bruid picture{animation:open linear both;animation-timeline:view();animation-range:entry 10% cover 46%}@keyframes open{from{clip-path:inset(12% 22% 6% 22%)}to{clip-path:inset(0)}}}}
+@media(max-width:860px){#bruid{height:104svh}.bt{grid-template-columns:minmax(0,1fr)}.bt h2{font-size:19vw}}
+</style>
+<section id="bruid"><picture><source media="(max-width:860px)" srcset="trouwdag-m.jpg"><img src="trouwdag.jpg" loading="lazy" alt="Een visagist werkt de lippen van een lachende bruid bij"></picture>
+<div class="bt"><h2>Ook op je trouwdag</h2><div><p>Vertel wat je aantrekt en hoe laat je klaar moet zijn. De rest bespreek je samen.</p><button class="btn" type="button" data-t="5">Bruidsmake-up toevoegen</button></div></div></section>
+
+<style>
+#aanvragen{position:relative;color:#fff;background:var(--c);transition:background-color .9s;z-index:1}
+#aanvragen canvas{position:absolute;left:0;top:0;width:100%;height:calc(100% + 30svh)}
+#aanvragen:not(.nogl){background:none}
+.rq{position:relative;min-height:100svh;padding:15svh var(--g) 12svh;display:flex;flex-direction:column;justify-content:center}
+#zin{font:300 clamp(39px,6.2vw,112px)/1.28 Imbue,Didot,serif;letter-spacing:-.02em;margin:0;max-width:15.5em}
+#zin input,#zin select{font:inherit;letter-spacing:inherit;color:inherit;background:transparent;border:0;border-bottom:1.5px solid #fff;border-radius:0;padding:0;height:1.26em;max-width:100%;cursor:pointer;vertical-align:baseline}
+#zin select{appearance:none;field-sizing:content;padding-right:.5em;background:linear-gradient(45deg,transparent 46%,#fff 46% 54%,transparent 54%) right .17em top 56%/.17em .17em no-repeat,linear-gradient(-45deg,transparent 46%,#fff 46% 54%,transparent 54%) right .03em top 56%/.17em .17em no-repeat}
+#zin option{color:#222;background:#fff;font:16px system-ui,sans-serif}
+#zin input[type=text]{width:4.6em;cursor:text}#zin ::placeholder{color:#fff;opacity:.72}
+#zin input[type=date]{min-width:4.4em;color-scheme:dark}
+#pick button{font:inherit;letter-spacing:inherit;border:0;border-radius:6px;background:#fff;color:var(--c);padding:0 .3em .03em;height:1.16em;line-height:1.05;cursor:pointer;margin-right:.12em;transition:transform .16s var(--out),color .9s}
+#pick button:active{transform:scale(.97)}#pick button::after{content:"";display:inline-block;width:.3em;height:.3em;margin-left:.2em;background:linear-gradient(45deg,transparent 45%,currentColor 45% 55%,transparent 55%),linear-gradient(-45deg,transparent 45%,currentColor 45% 55%,transparent 55%)}
+.eer{display:inline-flex;align-items:center;gap:14px;margin-top:5svh;min-height:44px;cursor:pointer;font-size:19px;align-self:flex-start}.eer input{appearance:none;width:26px;height:26px;margin:0;flex:none;border:1.5px solid #fff;border-radius:8px;cursor:pointer;display:grid;place-items:center}.eer input:checked{background:#fff}.eer input:checked::after{content:"";width:12px;height:6px;border:solid var(--c);border-width:0 0 2px 2px;transform:translateY(-2px) rotate(-45deg)}
+.go{margin-top:4svh!important}.go{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;margin-top:7svh}#som{font-size:19px}
+#say{min-height:1.6em;margin-top:18px;max-width:60ch}
+@media(max-width:860px){.go .btn{width:auto}#zin{line-height:1.4}}
+</style>
+<section id="aanvragen" aria-label="Afspraak aanvragen"><canvas id="lak2" aria-hidden="true"></canvas><div class="rq">
+<form id="zin">Hoi Natasja, ik wil graag een afspraak voor <span id="pick"></span><select id="erbij" aria-label="Behandeling toevoegen"></select>. Liefst op <input type="date" id="dag" aria-label="Voorkeursdag"> <select id="deel" aria-label="Dagdeel"><option>in de ochtend</option><option>in de middag</option><option>in de avond</option><option>op elk moment</option></select>.<span id="kl"> Mijn lak wordt <select id="kleur" aria-label="Lakkleur"></select>.</span> Groetjes, <input type="text" id="naam" aria-label="Je naam" placeholder="je naam" autocomplete="given-name"></form>
+<label class="eer"><input type="checkbox" id="eerder"><span>App me als er eerder een plek vrijkomt</span></label>
+<div class="go"><button class="btn" id="copy" type="button">Bericht kopiëren</button><span id="som"></span></div>
+<p id="say" role="status">Op de echte website opent dit bericht direct in WhatsApp.</p></div></section>
+
+<style>
+#weten{padding:42svh var(--g) 14svh;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 6vw}
+#weten h2{font-size:clamp(40px,4.3vw,76px);font-weight:300;line-height:1}
+#weten p{margin-top:20px;color:var(--mid);font-size:18px}
+@media(max-width:860px){#weten{grid-template-columns:minmax(0,1fr);padding-top:38svh}#weten h2{font-size:48px}}
+footer{background:var(--dk);color:#fff;padding:9svh var(--g) 120px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 6vw;font-size:15px;transition:background-color .9s}
+footer a{overflow-wrap:anywhere;padding:0!important;background-position:0 100%!important}
+@media(max-width:860px){footer{grid-template-columns:minmax(0,1fr)}}
+main{padding-bottom:96px}
+.fl{display:flex;flex-wrap:wrap;gap:6px 22px}
+.dock{position:fixed;z-index:5;left:50%;bottom:max(18px,env(safe-area-inset-bottom,0px));width:min(540px,calc(100vw - 32px));display:flex;align-items:center;justify-content:space-between;gap:16px;padding:6px 6px 6px 20px;border-radius:8px;background:var(--dk);color:#fff;transform:translate(-50%,160%);visibility:hidden;transition:transform .4s cubic-bezier(.32,.72,0,1),visibility .4s,background-color .9s}
+.dock.on{transform:translate(-50%,0);visibility:visible}
+.dock span{line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dock .btn{flex:none;min-height:40px;height:40px;padding:0 18px;border-radius:6px;font-size:15px}
+</style>
+<section id="weten" aria-label="Goed om te weten">
+<div><h2>Afzeggen kan tot 24 uur van tevoren</h2><p>Zeg je later af, dan worden de kosten van de behandeling in rekening gebracht.</p></div>
+<div><h2>Leg je vervolg&shy;afspraak op tijd vast</h2><p>De zomer is druk. Wie vooruit plant, heeft zeker een plek.</p></div>
+<div><h2>Verzetten? Laat het snel weten</h2><p>In drukke periodes lukt het niet altijd om een afspraak te verplaatsen.</p></div>
+</section></main>
+<footer><p>Opleidingen: House of Orange, Mood Massage Academy en Transformational Cupping</p><p><a class="lk" href="https://www.instagram.com/mua_natasja_nails_cupping">@mua_natasja_nails_cupping</a></p><p>Concept en ontwerp: Amir Bahmai. Sfeerbeelden via Pexels, geen werk van Natasja. Foto’s onder meer van cottonbro, RDNE en Rebornfilmes.</p><p><a class="lk" href="#agenda">Agenda en berichten voor Natasja (demo)</a></p><p class="fl"><a class="lk" href="privacie.html">Privacybeleid</a><a class="lk" href="voorwaarden.html">Algemene voorwaarden</a></p></footer>
+<style>
+#agenda{display:none;min-height:100svh;padding:28px var(--g) 12svh}
+.ag #agenda{display:block}.ag .stage,.ag main,.ag footer,.ag .dock{display:none}
+.ah{display:flex;justify-content:space-between;gap:20px;align-items:center;font-size:15px}
+#agenda h2{font-size:clamp(64px,10vw,170px);margin-top:7svh}
+#agenda .in{font-size:20px;margin-top:26px;max-width:58ch;color:var(--mid)}
+.ac{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px 6vw;margin-top:7svh;align-items:start}
+.ac h3{font-size:44px;margin:0 0 14px}.ac h3:not(:first-child){margin-top:56px}
+.ap{display:grid;grid-template-columns:5.2em minmax(0,1fr) auto;gap:4px 18px;align-items:center;min-height:84px;padding:12px 0;border-top:1px solid color-mix(in srgb,var(--dk) 18%,transparent)}
+.ap time{font:400 34px/1 Imbue,Didot,serif}.ap b{font-weight:600;font-size:18px;display:block}.ap span{font-size:15px;color:var(--mid)}
+.ap button,.an button{min-height:40px;height:40px;padding:0 16px;border-radius:6px;border:1px solid currentColor;background:none;cursor:pointer;font-size:15px;transition:transform .16s var(--out)}.ap button:active,.an button:active{transform:scale(.97)}
+.ap.free{background:var(--c);color:#fff;margin:0 -16px;padding-inline:16px;border-radius:16px;border-color:transparent}.ap.free span{color:#fff}
+.ap.new time{color:var(--c)}
+.ph2{position:sticky;top:24px;background:var(--dk);color:#fff;border-radius:28px;padding:26px;min-height:420px;display:flex;flex-direction:column;gap:12px}
+.tb{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:8px;background:#ffffff1a}.tb button{min-height:40px;height:40px;border:0;border-radius:6px;background:none;cursor:pointer;font-weight:500;transition:background-color .2s,color .2s}.tb [aria-pressed=true]{background:#fff;color:#1c0b0f}
+.log{display:flex;flex-direction:column;gap:12px;overflow-y:auto;overscroll-behavior:contain;overflow-anchor:none;max-height:max(260px,calc(100svh - 330px));padding:18px 2px 8px;scroll-padding-top:18px;scrollbar-width:thin;scrollbar-color:#fff5 transparent}.log>*{flex:none}
+.bb{border-radius:18px;padding:13px 17px;max-width:88%;line-height:1.45}.bb.o{background:var(--c);border-bottom-right-radius:4px;align-self:flex-end}.bb.i{background:#fff;color:#1c0b0f;border-bottom-left-radius:4px;align-self:flex-start}
+.nt{font-size:15px;color:#fffc;max-width:none;padding:6px 0}
+.an{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:14px}.an p{width:100%;font-size:15px;color:#fffc}
+.an .y1{background:#fff;color:#1c0b0f;border-color:#fff}
+@media(max-width:860px){.ac{grid-template-columns:minmax(0,1fr)}.ph2{position:static;order:-1;padding:18px;min-height:360px;scroll-margin-top:12px}.log{max-height:56svh}.ap{scroll-margin-block:120px}.ap{grid-template-columns:3.6em minmax(0,1fr) auto;gap:4px 12px}.ap button{padding:8px 14px}}
+</style>
+<section id="agenda" aria-label="Agenda voor Natasja"><div class="ah"><a class="lk" href="#top">Terug naar de website</a><button class="lk" id="opnieuw" type="button">Demo opnieuw starten</button></div>
+<h2>Agenda</h2><p class="in">Klanten boeken zelf via Instagram. Zegt iemand binnen 24 uur af, dan krijgt de eerstvolgende klant die eerder wil komen vanzelf een appje. Klanten en tijden zijn voorbeelden en er wordt niets echt verstuurd. Het is nu vandaag, 08:30.</p>
+<div class="ac"><div id="lijst"></div><div class="ph2" id="chat"><div class="tb" role="group" aria-label="Kies een gesprek"><button type="button" data-m="dm">Instagram-DM</button><button type="button" data-m="wa">WhatsApp</button></div><div class="log" id="log" tabindex="0" role="log" aria-label="Berichten"></div><div class="an" id="ant"></div></div></div></section>
+<div class="dock" id="dock"><span id="dt"></span><a class="btn" href="#aanvragen">Aanvragen</a></div>
+
+<script>
+{
+const $=i=>document.getElementById(i),R=document.documentElement;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const K=[['kersenrood','#a00d27','#c4163a'],['koper','#b5431a','#d8581f'],['honing','#946107','#c98a12'],['smaragd','#0e5a40','#107a55'],['nachtblauw','#1a3d96','#2450c0'],['pruim','#5b2377','#7a33a0']];
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);
+
+/* ---- Lacquer: a lit height field with a dripping lower edge ---- */
+const VS='attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
+const FS=`precision highp float;
+uniform vec2 S;uniform float U,T,E,L,F;uniform vec3 C0,C1;uniform vec2 O,P;uniform float Pk;
+float sd(vec2 p){float x=p.x;
+ float w=.62*sin(x*1.55+.4+T*.13)+.30*sin(x*2.9+2.1-T*.09)+.10*sin(x*5.1+T*.07);
+ return (p.y-E-L*w)*.82;}
+float fold(vec2 p){vec2 q=p*.92+vec2(.55,.2);float t=T*.075;
+ q+=.62*vec2(sin(q.y*1.35+t),cos(q.x*1.1-t*.8+1.));
+ q+=.44*vec2(sin(q.y*1.9+t*1.2+2.),cos(q.x*1.7+t+.4));
+ q+=.24*vec2(sin(q.y*2.9-t+1.),cos(q.x*2.6+t*1.3+3.));
+ return .62*sin(q.x*1.7+q.y*.9)+.38*sin(q.y*2.3-q.x*.7);}
+float hgt(vec2 p,float d){float w=.075,t=clamp(d/w,0.,1.);float pr=sqrt(max(0.,1.-(1.-t)*(1.-t)));
+ float r=length(p-O),rg=exp(-pow((r-F)*8.,2.))*.045*step(.001,F)*smoothstep(3.,.6,F);
+ float m=length(p-P);
+ return pr*.062+fold(p)*.19+rg-Pk*.045*exp(-m*m*18.);}
+float box(vec2 r,vec2 c,vec2 s,float b){vec2 q=abs(r-c)-s;return 1.-smoothstep(-b,b,max(q.x,q.y));}
+void main(){
+ vec2 p=vec2(gl_FragCoord.x,S.y-gl_FragCoord.y)/U;float d=-sd(p),px=1.2/U;
+ float a=smoothstep(0.,px*1.5,d);
+ float sh=.26*smoothstep(.05,-.01,sd(p-vec2(.0,.02)));
+ if(d<-.08){gl_FragColor=vec4(0.);return;}
+ float e=.0032;vec2 ex=vec2(e,0.),ey=vec2(0.,e);
+ float h=hgt(p,d),hx=hgt(p+ex,-sd(p+ex)),hy=hgt(p+ey,-sd(p+ey));
+ vec3 n=normalize(vec3(-(hx-h)/e,-(hy-h)/e,.62));
+ vec3 r=reflect(vec3(0.,0.,-1.),n);
+ vec3 C=mix(C0,C1,1.-smoothstep(F-.03,F+.03,length(p-O)));
+ float up=clamp(-n.y*.5+.5,0.,1.);
+ vec3 col=C*mix(.16,1.12,smoothstep(.1,.95,up*.72+n.z*.3));
+ col+=C*C*.55*pow(clamp(1.-n.z,0.,1.),1.4);
+ float k=box(r.xy,vec2(-.10,-.70),vec2(.75,.05),.10)*.62+box(r.xy,vec2(.80,.05),vec2(.03,.45),.09)*.34+box(r.xy,vec2(-.66,.30),vec2(.02,.22),.10)*.2+smoothstep(.35,.98,r.y)*.07;
+ col+=mix(C*1.6,vec3(1.,.95,.93),.62)*k*.85;
+ float g=box(r.xy,vec2(.05,-.60),vec2(.55,.006),.022)*.5+box(r.xy,vec2(.70,.0),vec2(.005,.34),.02)*.34;col+=vec3(1.,.97,.95)*g;
+ col=mix(col,col*col*(3.-2.*col),.35);
+ float n1=fract(sin(dot(gl_FragCoord.xy,vec2(12.98,78.2)))*43758.5)-.5;col+=n1*.012;
+ float al=max(a,sh*(1.-a));
+ gl_FragColor=vec4(clamp(col,0.,1.)*a,al);}`;
+function Lac(cv,o){
+ const gl=cv.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false,powerPreference:'high-performance'});
+ if(!gl)return null;
+ const sh=(t,s)=>{const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS)){console.error(gl.getShaderInfoLog(x));return null}return x};
+ const v=sh(gl.VERTEX_SHADER,VS),f=sh(gl.FRAGMENT_SHADER,FS);if(!v||!f)return null;
+ const pr=gl.createProgram();gl.attachShader(pr,v);gl.attachShader(pr,f);gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))return null;
+ gl.useProgram(pr);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(pr,0,'a');const al=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(al);gl.vertexAttribPointer(al,2,gl.FLOAT,false,0,0);
+ const u={};for(const n of['S','U','T','E','L','F','C0','C1','O','P','Pk'])u[n]=gl.getUniformLocation(pr,n);
+ const s={E:9,L:0,F:0,c0:rgb(K[0][2]),c1:rgb(K[0][2]),O:[0,0],P:[-9,-9],Pk:0,vis:true,W:1,H:1,vh:1};
+ s.size=()=>{const w=cv.clientWidth,h=cv.clientHeight;s.W=w;s.H=h;s.vh=innerHeight;const q=Math.min(devicePixelRatio||1,1.5,Math.sqrt(1.9e6/(w*h||1)));s.q=q;cv.width=Math.round(w*q);cv.height=Math.round(h*q);gl.viewport(0,0,cv.width,cv.height)};
+ s.draw=t=>{gl.uniform2f(u.S,cv.width,cv.height);gl.uniform1f(u.U,s.vh*s.q);gl.uniform1f(u.T,t);gl.uniform1f(u.E,s.E);gl.uniform1f(u.L,s.L);gl.uniform1f(u.F,s.F);gl.uniform3fv(u.C0,s.c0);gl.uniform3fv(u.C1,s.c1);gl.uniform2fv(u.O,s.O);gl.uniform2fv(u.P,s.P);gl.uniform1f(u.Pk,s.Pk);gl.drawArrays(gl.TRIANGLES,0,3)};
+ return s;}
+const l1=Lac($('lak1')),l2=Lac($('lak2'));
+if(!l1)$('stage').classList.add('nogl');if(!l2)$('aanvragen').classList.add('nogl');
+let prog=0;const ease=x=>1-Math.pow(1-x,3),T0=performance.now();let ptr=[-9,-9],pk=0,fl=null;
+const layout=()=>{for(const l of[l1,l2])l?.size()};
+const scroll=()=>{const r=$('stage').getBoundingClientRect();prog=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));
+ const u=$('ui'),o=Math.max(0,1-prog*5);u.style.opacity=o;$('wm').style.transform=`translateY(${-prog*70}svh)`;u.style.visibility=o?'visible':'hidden'};
+const frame=now=>{
+ const t=(now-T0)/1000;
+ if(fl){const q=Math.min(1,(now-fl)/1500),F=ease(q)*3.1;for(const l of[l1,l2])if(l)l.F=F;if(q===1){for(const l of[l1,l2])if(l){l.c0=l.c1;l.F=0}fl=null}}
+ if(l1&&l1.vis&&prog<1){const p=Math.max(0,(prog-.06)/.8);l1.L=.05+.13*Math.sin(Math.PI*Math.min(1,p*.9+.05));l1.E=1.16-1.5*Math.min(1,p);
+  l1.P=[l1.P[0]+(ptr[0]-l1.P[0])*.08,l1.P[1]+(ptr[1]-l1.P[1])*.08];l1.Pk+=(pk-l1.Pk)*.06;l1.draw(t+4)}
+ else if(l1&&prog>=1&&!l1.clr){l1.E=-9;l1.L=0;l1.draw(t)}
+ if(l2&&l2.vis){l2.E=(l2.H/l2.vh)-.17;l2.L=.10;l2.draw(t+30)}
+ if(!calm||fl)requestAnimationFrame(frame)};
+const kick=()=>{if(calm)requestAnimationFrame(frame)};
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const l=e.target.id==='lak1'?l1:l2;if(l)l.vis=e.isIntersecting;kick()}));vio.observe($('lak1'));vio.observe($('lak2'));
+addEventListener('scroll',()=>{scroll();kick()},{passive:true});
+let rz;let lw=innerWidth;const ro=new ResizeObserver(()=>{clearTimeout(rz);rz=setTimeout(()=>{layout();scroll();kick()},120)});ro.observe($('aanvragen'));ro.observe($('stage'));
+if(matchMedia('(hover:hover)').matches&&!calm)$('stage').addEventListener('pointermove',e=>{const q=[e.clientX/innerHeight,e.clientY/innerHeight];if(!pk&&l1)l1.P=q;ptr=q;pk=1});
+$('stage').addEventListener('pointerleave',()=>pk=0);
+layout();scroll();requestAnimationFrame(frame);
+/* ---- Film ---- */
+const v=$('film'),small=matchMedia('(max-width:860px)').matches;v.poster=small?'film-m.jpg':'film.jpg';v.src=small?'film-m.mp4':'film.mp4';
+const pz=document.querySelector('.pz'),sync=()=>{pz.classList.toggle('off',v.paused);pz.setAttribute('aria-label',v.paused?'Film afspelen':'Film pauzeren')};
+v.addEventListener('play',sync);v.addEventListener('pause',sync);pz.addEventListener('click',()=>v.paused?v.play().catch(()=>{}):v.pause());if(calm){v.autoplay=false;v.pause()}sync();
+
+/* ---- Treatments and message ---- */
+const T=[['Manicure',30,0],['Gellak',40,0],['Nieuwe set',65,0],['Daglook',55,1],['Make-up voor een feest',75,1],['Bruidsmake-up',250,1],['Cupping rug en schouders',45,2],['Cupping hele lichaam',75,2]];
+const L={6:'Rug en schouders<small>30 min</small>',7:'Hele lichaam<small>60 min</small>',4:'Avond of feest',5:'Bruid'};
+const set=new Set();let shade=0,near=true,dockWant=false;
+$('hearts').lastElementChild.innerHTML=K.map((k,i)=>`<label style="--h:${k[2]}"><input type="radio" name="lak" value="${i}" aria-label="${k[0]}"${i?'':' checked'}><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 30.5C7 23.4 2.5 18.2 2.5 11.8 2.5 7 6.2 3.5 10.4 3.5c2.7 0 5.1 1.4 6.6 3.8 1.5-2.4 3.9-3.8 6.6-3.8 4.2 0 7.9 3.5 7.9 8.3 0 6.4-4.5 11.6-14.5 18.7z"/></svg></label>`).join('');
+$('kleur').innerHTML=K.map((k,i)=>`<option value="${i}">${k[0]}</option>`).join('');
+document.querySelectorAll('.list').forEach(u=>u.innerHTML=T.map((t,i)=>t[2]==u.dataset.s?`<li><button type="button" data-t="${i}" aria-pressed="false"><span class="d">${L[i]||t[0]}</span><b>€ ${t[1]}</b><i></i></button></li>`:'').join(''));
+const low=s=>s[0].toLowerCase()+s.slice(1),ids=()=>[...set].sort((a,b)=>a-b);
+const join=a=>a.length>1?a.slice(0,-1).join(', ')+' en '+a.at(-1):a[0]||'';
+const nails=()=>ids().some(i=>T[i][2]===0);
+const text=()=>{
+ const n=ids().map(i=>low(T[i][0])),q=$('dag').value,naam=$('naam').value.trim(),m=$('deel').value;
+ const d=q?new Date(q+'T12:00').toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'}):'';
+ return `Hoi Natasja, ik wil graag een afspraak voor ${join(n)}. `+(d?`Liefst op ${d} ${m}.`:m==='op elk moment'?'Het tijdstip maakt niet uit.':`Liefst ${m}.`)+(nails()?` Mijn lak wordt ${K[shade][0]}.`:'')+($('eerder').checked?' Komt er eerder een plek vrij? Dan hoor ik het graag.':'')+` Groetjes${naam?', '+naam:''}`};
+const draw=()=>{
+ const a=ids(),sum=a.reduce((s,i)=>s+T[i][1],0);
+ document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',set.has(+b.dataset.t)));
+ document.querySelector('.btn[data-t]').textContent=set.has(5)?'Toegevoegd, haal weg':'Bruidsmake-up toevoegen';
+ $('pick').innerHTML=a.map(i=>`<button type="button" data-x="${i}" aria-label="${T[i][0]} verwijderen">${low(T[i][0])}</button> `).join('');
+ $('erbij').innerHTML=`<option value="">${a.length?'nog iets':'kies een behandeling'}</option>`+T.map((t,i)=>set.has(i)?'':`<option value="${i}">${t[0]}, € ${t[1]}</option>`).join('');
+ $('som').textContent=a.length?`Samen € ${sum} (voorbeeldprijs)`:'';$('kl').hidden=!nails();
+ if(a.length)$('dt').textContent=`€ ${sum}, ${join(a.map(i=>low(T[i][0])))}`;
+ if(a.length&&$('say').textContent==='Kies eerst een behandeling.')$('say').textContent=done;
+ dockWant=a.length>0&&!near&&scrollY>0;dockCheck();
+ window.claude?.hot?.snapshot?.(()=>({p:[...set],k:shade,d:$('dag').value,m:$('deel').value,n:$('naam').value,e:$('eerder').checked}))};
+const paint=(k,from)=>{
+ shade=k;R.dataset.k=k;document.querySelectorAll('[name=lak]').forEach(r=>r.checked=r.value==k);$('kleur').value=k;
+ for(const l of[l1,l2])if(l){if(fl){l.c0=l.c1}l.c1=rgb(K[k][2]);if(from){const r=from.getBoundingClientRect(),c=(l===l1?$('lak1'):$('lak2')).getBoundingClientRect();l.O=[(r.left+r.width/2-c.left)/innerHeight,(r.top+r.height/2-c.top)/innerHeight];l.F=0}else l.c0=l.c1}
+ if(from){fl=calm?performance.now()-1500:performance.now()}kick();draw()};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-t]'),x=e.target.closest('[data-x]');
+ if(t){const i=+t.dataset.t;set.has(i)?set.delete(i):set.add(i);draw()}
+ if(x){set.delete(+x.dataset.x);draw();$('erbij').focus({preventScroll:true})}});
+$('hearts').addEventListener('change',e=>paint(+e.target.value,e.target));
+$('kleur').addEventListener('change',e=>paint(+e.target.value,e.target));
+$('erbij').addEventListener('change',e=>{if(e.target.value!==''){set.add(+e.target.value);draw()}});
+$('zin').addEventListener('submit',e=>e.preventDefault());for(const i of['dag','deel','naam','eerder'])$(i).addEventListener('input',draw);
+const vis=new Map(),io=new IntersectionObserver(es=>{es.forEach(e=>vis.set(e.target,e.isIntersecting));near=[...vis.values()].some(Boolean);draw()});io.observe($('aanvragen'));io.observe($('stage'));io.observe(document.querySelector('footer'));
+/* hide the dock whenever it would sit on top of text */
+const dockText=[...document.querySelectorAll('main p,main h2,main h3,main li,main label,main form,main .go,footer p,#bruid .btn')];
+function dockCheck(){
+ const dk=$('dock');
+ if(!dockWant){dk.classList.remove('on');return}
+ dk.classList.add('on');
+ const w=dk.offsetWidth,h=dk.offsetHeight,bt=parseFloat(getComputedStyle(dk).bottom)||18,L=(innerWidth-w)/2;
+ const r={left:L,right:L+w,top:innerHeight-bt-h,bottom:innerHeight-bt},m=6;
+ const hit=dockText.some(el=>{if(!el.getClientRects().length)return false;const b=el.getBoundingClientRect();
+  if(b.bottom<r.top-m||b.top>r.bottom+m||b.right<r.left-m||b.left>r.right+m)return false;
+  if(el.matches('li,form,.go'))return true;
+  const rg=document.createRange();rg.selectNodeContents(el);return [...rg.getClientRects()].some(t=>t.width>0&&t.bottom>=r.top-m&&t.top<=r.bottom+m&&t.right>=r.left-m&&t.left<=r.right+m)});
+ if(hit)dk.classList.remove('on');}
+let dkT;addEventListener('scroll',()=>{dockCheck();clearTimeout(dkT);dkT=setTimeout(dockCheck,450)},{passive:true});addEventListener('resize',dockCheck);
+/* photo follows the group in the middle of the screen */
+const figs=[...$('fr').children];let cur=0;
+const gio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const i=[...$('grps').children].indexOf(e.target);if(i===cur)return;figs.forEach((f,j)=>{f.classList.toggle('was',j===cur);f.classList.toggle('on',j===i);f.style.zIndex=j===i?2:j===cur?1:0});cur=i;const o=figs.map((f,j)=>j!==i&&f);setTimeout(()=>{if(cur===i)o.forEach(f=>f&&f.classList.remove('was'))},1050)}),{rootMargin:'-50% 0px -50% 0px'});
+[...$('grps').children].forEach(g=>gio.observe(g));
+const p2=n=>String(n).padStart(2,'0'),today=()=>{const d=new Date();return `${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`};$('dag').min=today();
+const done='Op de echte website opent dit bericht direct in WhatsApp.';
+$('copy').addEventListener('click',async()=>{if(!set.size){$('say').textContent='Kies eerst een behandeling.';$('erbij').focus();return}
+ $('dag').min=today();const dv=$('dag').value;
+ if(dv&&(!$('dag').validity.valid||dv<today())){$('say').textContent='Kies een datum vanaf vandaag.';$('dag').focus();return}
+ try{await navigator.clipboard.writeText(text());$('say').textContent='Gekopieerd. '+done}catch{$('say').textContent='Kopiëren lukte niet. Dit is je bericht: '+text()}});
+/* ---- Calendar demo: a late cancellation is offered to the next customer who opted in ---- */
+{
+const NOW=510,DAY=1440,hm=t=>String(t%DAY/60|0).padStart(2,'0')+':'+String(t%60).padStart(2,'0'),wd=t=>t<DAY?'vandaag':'morgen',at=t=>`${wd(t)} om ${hm(t)}`;
+let A,slot,ask,skip,C,to,mode='dm',D,Dq,bk;
+const reset=()=>{A=[[600,120,'Sanne','nieuwe set',1],[750,45,'Fleur','daglook',0],[810,60,'Iris','gellak',1],[930,30,'Noor','cupping rug en schouders',1],[DAY+600,45,'Eva','manicure',1],[DAY+660,60,'Lotte','gellak',0],[DAY+840,60,'Mila','gellak',1]].map(a=>({t:a[0],d:a[1],n:a[2],w:a[3],o:a[4]}));slot=ask=null;skip=new Set();C=[];to='';mode='dm';dm0();show()};
+const say=(k,x)=>C.push([k,x]);
+const next=()=>{
+ ask=A.filter(a=>a.t>slot.t&&a.o&&a.d<=slot.d&&!skip.has(a.n)).sort((a,b)=>a.t-b.t)[0]||null;
+ if(!ask){say('n',`Niemand anders kan of wil eerder komen. De plek van ${at(slot.t)} blijft vrij en Natasja krijgt daar bericht van.`);return}
+ to=ask.n;say('t',ask.n);say('o',`Hoi ${ask.n}! Er is ${at(slot.t)} een plek vrijgekomen bij Natasja. Wil je je afspraak van ${at(ask.t)} (${ask.w}) naar voren halen? Laat het binnen 15 minuten weten, daarna vraag ik de volgende.`)};
+const cancel=a=>{
+ A=A.filter(b=>b!==a);mode='wa';C=[];skip=new Set();to='';
+ if(a.t-NOW>=DAY){slot=ask=null;say('n',`${a.n} zegt meer dan 24 uur van tevoren af. Dat is kosteloos, en er gaat geen automatisch appje uit.`)}
+ else{slot={t:a.t,d:a.d};say('n',`${a.n} zegt binnen 24 uur af. De plek van ${at(a.t)} is vrij, ${a.d} minuten.`);next()}show(1)};
+const answer=k=>{
+ const a=ask;
+ if(k==='ja'){say('i','Ja, graag!');const old={t:a.t,d:a.d};a.t=slot.t;a.v=1;say('o',`Top, je staat nu ${at(a.t)} in de agenda. Je oude tijd is vervallen. Tot dan!`);
+  if(old.t-NOW<DAY){slot=old;say('n',`Nu is de oude plek van ${a.n} vrij, ${at(old.t)}.`);skip.add(a.n);next()}
+  else{slot=ask=null;say('n',`De oude plek van ${a.n}, ${at(old.t)}, staat weer open op de website.`)}}
+ else{say(k==='nee'?'i':'n',k==='nee'?'Nee, dat lukt me niet.':'15 minuten geen reactie.');if(k==='nee')say('o','Geen probleem, je eigen afspraak blijft gewoon staan.');skip.add(a.n);next()}
+ show(1)};
+const fitLog=()=>{const lg=$('log');lg.style.paddingBottom='';lg.scrollTop=1e6;
+ const lr=lg.getBoundingClientRect(),pad=parseFloat(getComputedStyle(lg).paddingTop),gap=parseFloat(getComputedStyle(lg).rowGap)||12;
+ const cut=[...lg.children].find(c=>{const b=c.getBoundingClientRect();return b.top<lr.top+pad-1&&b.bottom>lr.top+1});
+ if(!cut)return;
+ const b=cut.getBoundingClientRect(),before=lg.scrollTop,need=b.bottom-lr.top+gap,last=lg.lastElementChild.getBoundingClientRect();
+ if(last.top-need>=lr.top+pad-1){lg.style.paddingBottom=need+'px';lg.scrollTop=1e6;return}
+ lg.scrollTop=Math.max(0,before-(lr.top+pad-b.top))};
+const show=j=>{
+ const rows=[...A.map(a=>({...a,a})),...(slot?[{...slot,free:1}]:[])].sort((a,b)=>a.t-b.t);
+ $('lijst').innerHTML=[0,1].map(q=>`<h3>${q?'Morgen':'Vandaag'}</h3>`+rows.filter(x=>(x.t>=DAY)==q).map(x=>x.free?`<div class="ap free"><time>${hm(x.t)}</time><div><b>Vrijgekomen</b><span>${x.d} minuten${ask?`, gevraagd aan ${ask.n}`:''}</span></div></div>`:`<div class="ap${x.v?' new':''}" data-i="${A.indexOf(x.a)}"><time>${hm(x.t)}</time><div><b>${x.n}</b><span>${x.w}, ${x.d} min${x.v===1?', naar voren gehaald':(x.v?', geboekt via Instagram':'')+(x.o?', wil graag eerder':'')}</span></div><button type="button" data-c="${A.indexOf(x.a)}"${ask?' hidden':''} aria-label="${x.n} zegt af">Zegt af</button></div>`).join('')).join('');
+ const M=mode==='dm'?D:C,W=mode==='dm'?['i','o']:['o','i'];
+ document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode));
+ $('log').innerHTML=M.length?M.map(m=>m[0]==='t'?`<p class="nt"><b>Aan ${m[1]}</b></p>`:m[0]==='n'?`<p class="nt">${m[1]}</p>`:`<div class="bb ${m[0]}">${m[1]}</div>`).join(''):`<p class="nt">${mode==='dm'?'Stuur een bericht alsof je een klant bent.':'Tik in de agenda op “Zegt af”. Hier zie je welk bericht er uitgaat en aan wie.'}</p>`;
+ $('ant').innerHTML=mode==='dm'?`<p>${Dq.length>1?'Kies wat de klant stuurt':''}</p>`+Dq.map((q,i)=>`<button type="button" data-q="${i}"${i?'':' class="y1"'}>${q[0]}</button>`).join(''):ask?`<p>Wat antwoordt ${ask.n}?</p><button type="button" class="y1" data-r="ja">Ja, graag</button><button type="button" data-r="nee">Nee</button><button type="button" data-r="stil">Geen reactie</button>`:'';
+ fitLog();
+ if(j&&innerWidth<861)$('chat').scrollIntoView({behavior:calm?'auto':'smooth',block:'start'})};
+/* DM assistant: offers real gaps in the calendar and books into it */
+const W=[['gellak',60,40],['manicure',45,30],['daglook',45,55],['cupping rug en schouders',30,45]];
+const vrij=d=>{const o=[];for(const q of[0,DAY])for(let t=q+600;t+d<=q+1080;t+=30){if(t<NOW+60)continue;const hit=(b,l)=>t<b+l&&b<t+d;if(!A.some(a=>hit(a.t,a.d))&&!(ask&&slot&&hit(slot.t,slot.d)))o.push(t)}
+ const v=o.filter(t=>t<DAY),m=o.filter(t=>t>=DAY);return [...new Set([v[0],v[v.length-1],m[0],m[m.length-1]])].filter(t=>t!=null).slice(0,3)};
+const zeg=x=>D.push(['o',x]),kl=x=>D.push(['i',x]),pas=x=>D.push(['n',x]);
+const intro='Hoi! Ik ben de automatische assistent van Natasja. ';
+const vraag=()=>{Dq=[['Heb je plek voor gellak?',()=>tijd(W[0])],['Ik wil graag een manicure',()=>tijd(W[1])],['Kan ik een daglook boeken?',()=>tijd(W[2])],['Heb je plek voor cupping?',()=>cup()],['Ik zoek bruidsmake-up',()=>bruid()]]};
+function dm0(){D=[];bk=null;vraag()}
+const hoi=()=>D.filter(m=>m[0]==='o').length?'':intro;
+const tijd=w=>{const v=vrij(w[1]);bk=w;
+ if(!v.length){zeg(hoi()+'Vandaag en morgen zit Natasja vol. Ik geef je bericht door, dan zoekt ze zelf een moment voor je.');pas('Natasja krijgt een melding en neemt het gesprek over.');Dq=[['Nieuw gesprek',dm0,1]];return}
+ zeg(hoi()+`${w[0][0].toUpperCase()+w[0].slice(1)} duurt ${w[1]} minuten en kost € ${w[2]}. Ik heb deze tijden vrij. Welke past je?`);
+ Dq=[...v.map(t=>[at(t),()=>boek(t)]),['Kan het een andere dag?',()=>{zeg('Dat kan. In deze demo zie je alleen vandaag en morgen, op de echte website kijk ik verder vooruit. Kies je toch een van deze tijden?');Dq=v.map(t=>[at(t),()=>boek(t)])}]]};
+const cup=()=>{zeg(hoi()+'Cupping is alleen voor vrouwen. Ben je zwanger, gebruik je bloedverdunners of heb je een huidaandoening?');
+ Dq=[['Nee, niets daarvan',()=>tijd(W[3])],['Ja, ik ben zwanger',()=>{zeg('Dan boek ik nog niets in. Overleg eerst met je arts. Ik geef je bericht door aan Natasja, zij neemt contact met je op.');pas('Natasja krijgt een melding en neemt het gesprek over.');Dq=[['Nieuw gesprek',dm0,1]]}]]};
+const bruid=()=>{zeg(hoi()+'Wat leuk! Bruidsmake-up bespreekt Natasja graag zelf met je. Wanneer is de bruiloft?');
+ Dq=[['Op 12 juni',()=>{zeg('Dankjewel, ik geef het door. Natasja stuurt je zelf een bericht.');pas('Natasja krijgt een melding met de datum en neemt het gesprek over.');Dq=[['Nieuw gesprek',dm0,1]]}]]};
+const boek=t=>{let n='Lisa',k=2;while(A.some(a=>a.n===n))n=['Lisa','Julia','Emma','Sophie','Anna','Nina'][k++-1]||'Klant '+k;
+ const a={t,d:bk[1],n,w:bk[0],o:0,v:2};A.push(a);if(slot&&!ask&&t<slot.t+slot.d&&slot.t<t+a.d)slot=null;
+ zeg(`Geboekt: ${bk[0]}, ${at(t)}. ${t-NOW>=DAY?'Afzeggen kan kosteloos tot 24 uur van tevoren, daarna betaal je de behandeling.':'Let op: dit is al binnen 24 uur, dus kosteloos afzeggen kan niet meer.'} Wil je een appje als er eerder een plek vrijkomt?`);pas(`${n} staat nu in de agenda van Natasja.`);
+ const eind=()=>{Dq=[['Bekijk in de agenda',()=>{const e=document.querySelector(`[data-i="${A.indexOf(a)}"]`);e?.scrollIntoView({behavior:calm?'auto':'smooth',block:'center'})},2],['Nieuw gesprek',dm0,1]]};
+ Dq=[['Ja, stuur maar een appje',()=>{a.o=1;zeg('Doe ik. Stuur me nog even je mobiele nummer, dan ontvang je ook de bevestiging via WhatsApp. Tot dan!');eind()}],['Nee, dit is prima',()=>{zeg('Helemaal goed. Tot dan!');eind()}]]};
+$('agenda').addEventListener('click',e=>{const c=e.target.closest('[data-c]'),q=e.target.closest('[data-r]');if(c)cancel(A[+c.dataset.c]);if(q)answer(q.dataset.r);
+ const m=e.target.closest('[data-m]'),z=e.target.closest('[data-q]');if(m){mode=m.dataset.m;show()}
+ if(z){const x=Dq[+z.dataset.q];if(!x[2])kl(x[0]);x[1]();if(x[2]!==2){show();$('ant').querySelector('button')?.focus({preventScroll:true})}}});
+$('opnieuw').addEventListener('click',reset);
+const route=()=>{const on=location.hash==='#agenda',was=document.body.classList.contains('ag');document.body.classList.toggle('ag',on);if(on)scrollTo({top:0,behavior:'instant'});else if(was){const t=location.hash.length>1&&document.getElementById(location.hash.slice(1));requestAnimationFrame(()=>t?t.scrollIntoView():scrollTo({top:0,behavior:'instant'}))}};
+addEventListener('hashchange',route);reset();route();
+}
+const start=s=>{(s.p||[]).forEach(i=>T[i]&&set.add(i));if(s.d)$('dag').value=s.d;if(s.m)$('deel').value=s.m;if(s.n)$('naam').value=s.n;$('eerder').checked=!!s.e;paint(K[s.k]?s.k:0)};
+const hot=window.claude?.hot;hot?.ready?hot.ready(d=>start(d||{})):start(hot?.data??{});
+}
+</script>
+</body>
+</html>
